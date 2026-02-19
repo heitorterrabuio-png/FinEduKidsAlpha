@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FinEdu Kids</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<header>
+    <!-- 💰 FinEdu Kids -->
+    <img id="logo" src="assets/imgs/Sem título1.png">
+</header>
+
+<div class="container">
+
+    <div class="xp">
+        XP: <span id="xp">0</span> 
+        <span class="nivel" id="nivel">🐣 Iniciante</span>
+        <span id="vidas" style="margin-left:6px;">❤️❤️❤️</span>
+        <span id="porcentagem" style="margin-left:6px;">Acertos: 0%</span>
+    </div>
+
+
+    <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+    </div>
+
+    <div class="card">
+        <div class="pergunta" id="pergunta"></div>
+        <div id="opcoes"></div>
+        <!-- Botão Próxima será criado via JS quando necessário -->
+    </div>
+
+</div>
+
+<script src="js/perguntas.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
